@@ -61,6 +61,6 @@
   },
   "devDependencies": {
     "@aeolus-fleet/core": "^0.40.0",
-    "@testcontainers/postgresql": "^12.2.0"
+    "@testcontainers/postgresql": "^12.2.2"
   }
 }
